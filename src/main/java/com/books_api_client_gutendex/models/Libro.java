@@ -1,0 +1,45 @@
+package com.books_api_client_gutendex.models;
+
+import java.util.List;
+
+public class Libro {
+
+    List<String> editors;
+
+
+    /*
+    {
+  "id": 10,
+  "title": "The King James Version of the Bible",
+  "authors": [],
+  "summaries": [
+    "\"The King James Version of the Bible\" is an English translation of the Christian Bible commissioned in 1604 and published in 1611 under King James VI and I. This translation for the Church of England contains 80 books and was created to address controversies surrounding existing versions. Celebrated for its majestic style, it has profoundly shaped English literature, Christian thought, and everyday speech for over four centuries. The translation became the unchallenged standard in English Protestant churches and remains one of the most widely read versions today. (This is an automatically generated summary.)"
+  ],
+  "editors": [],
+  "translators": [],
+  "subjects": [
+    "Bible"
+  ],
+  "bookshelves": [
+    "Banned Books List from the American Library Association",
+    "Category: Classics of Literature",
+    "Category: Religion/Spirituality"
+  ],
+  "languages": [
+    "en"
+  ],
+  "copyright": false,
+  "media_type": "Text",
+  "formats": {
+    "text/html": "https://www.gutenberg.org/ebooks/10.html.images",
+    "application/epub+zip": "https://www.gutenberg.org/ebooks/10.epub3.images",
+    "application/x-mobipocket-ebook": "https://www.gutenberg.org/ebooks/10.kf8.images",
+    "text/plain; charset=us-ascii": "https://www.gutenberg.org/ebooks/10.txt.utf-8",
+    "application/rdf+xml": "https://www.gutenberg.org/ebooks/10.rdf",
+    "image/jpeg": "https://www.gutenberg.org/cache/epub/10/pg10.cover.medium.jpg",
+    "application/octet-stream": "https://www.gutenberg.org/cache/epub/10/pg10-h.zip"
+  },
+  "download_count": 12411
+}
+    * */
+}
