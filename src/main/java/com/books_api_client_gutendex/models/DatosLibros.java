@@ -9,7 +9,13 @@ import java.util.List;
 public record DatosLibros(
         @JsonAlias("id") int idLibro,
         @JsonAlias("title") String nombreLibro,
-        @JsonAlias("authors") List<String> autores,
-        @JsonAlias("download_count") int conteoDescargas
+        @JsonAlias("authors") List<DatosAutor> autores,
+        @JsonAlias("download_count") Integer conteoDescargas
+        /*
+        @JsonAlias("count") int idLibro,
+        @JsonAlias("next") int next,
+        @JsonAlias("previous") int previous
+        */
         ) {
+
 }
